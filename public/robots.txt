@@ -1,0 +1,62 @@
+# robots.txt for EcoLense (EcoWatch Intelligence)
+# https://ecolense.com / https://ecowatch-ghana.vercel.app
+
+User-agent: *
+Allow: /
+Allow: /about.html
+Allow: /terms.html
+Allow: /privacy.html
+Allow: /favicon.svg
+Allow: /og-preview.svg
+Allow: /manifest.json
+Allow: /sw.js
+Allow: /icon-192.png
+Allow: /icon-512.png
+Allow: /icon-maskable-192.png
+Allow: /icon-maskable-512.png
+Allow: /apple-touch-icon.png
+Disallow: /api/
+
+# AI Search Bots & Advanced LLM Retrieval Agents
+User-agent: GPTBot
+Allow: /
+Allow: /about.html
+Allow: /terms.html
+Allow: /privacy.html
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+Allow: /about.html
+Allow: /terms.html
+Allow: /privacy.html
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /about.html
+Allow: /terms.html
+Allow: /privacy.html
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /about.html
+Allow: /terms.html
+Allow: /privacy.html
+Disallow: /api/
+
+User-agent: Applebot-Extended
+Allow: /
+Allow: /about.html
+Allow: /terms.html
+Allow: /privacy.html
+Disallow: /api/
+
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+
+# Sitemaps
+Sitemap: https://ecowatch-ghana.vercel.app/sitemap.xml
+Sitemap: https://ecolense.com/sitemap.xml
